@@ -9,7 +9,7 @@ const SectionExperience = () => {
       <div className='experienceItem'>
         <div className='experienceHeading'>
           <h3>Desarrollador Web Freelance</h3>
-          <span className='experienceDate'>2024 - Actualidad</span>
+          <span className='experienceDate'>2026 - Actualidad</span>
         </div>
         <p className='experienceCompany'>Autónomo</p>
         <p className='experienceDescription'>
